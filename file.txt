@@ -1,0 +1,19 @@
+commands
+
+npm install
+sudo systemctl restat nginx
+pm2 start index.js
+pm2 startup
+pm2 save
+pm2 logs index --lines 20
+sudo lsof -i :3000
+sudo fuser -k 3000/tcp
+
+
+sudo chown -R ec2-user:ec2-user /home/ec2-user/aws-delpoyment-project-nov-2025/ #to change the permission of the npm and give permsion to ec2-usersudo systemctl status nginx
+sudo systemctl start nginx
+sudo firewall-cmd --add-service=http --permanent
+sudo firewall-cmd --reload
+sudo systemctl restart nginx
+sudo netstat -tulnp | grep :80
+
